@@ -13,6 +13,14 @@ unordered_map<int, int> countFreq(const vector<int>& numbers) {
     return freq;
 }
 int main() {
+    int part;
+    cout << "Which part do you want to solve? (1 or 2): ";
+    cin >> part;
+    while (part != 1 && part != 2) {
+        cout << "Please enter 1 or 2: ";
+        cin >> part;
+    }
+
     ifstream fin("../input.txt");
     vector<int> numbers;
     int num;
@@ -24,9 +32,15 @@ int main() {
         cout << value << ": " << count << '\n';
     }*/
     vector<pair<int, int>>sorted_freq(freq.begin(), freq.end());
-    sort(sorted_freq.begin(), sorted_freq.end(), [](const auto& a, const auto& b){
-        return a.second>b.second;
-    });
+    if (part == 1) {
+        sort(sorted_freq.begin(), sorted_freq.end(), [](const auto& a, const auto& b){
+            return a.second>b.second;
+        });
+    } else {
+        sort(sorted_freq.begin(), sorted_freq.end(), [](const auto& a, const auto& b){
+            return b.second>a.second;
+        });
+    }
     int result = 1;
     for(int i=0;i<=2;i++){
         result*=sorted_freq[i].first;

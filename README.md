@@ -6,7 +6,7 @@ My solutions for [Advent of Code 2026](https://adventofcode.com/2026), implement
 
 ## Repository Structure
 
-Each day is self-contained inside its own directory (`day1/`, `day2/`, etc.) with input data, source files for both parts, and a day-specific `README.md` explaining the algorithm and complexity.
+Each day is self-contained inside its own directory (`day1/`, `day2/`, etc.) with input data, one source file per language that prompts for the part to solve, and a day-specific `README.md` explaining the algorithm and complexity.
 
 ```text
 Advent2026/
@@ -27,7 +27,7 @@ Advent2026/
 | :---: | :--- | :---: | :---: | :---: | :--- |
 | [Day 1](./day1/) | Top-3 Frequent Numbers | ✅ | ✅ | ✅ | Hash map frequency count + sorting |
 | [Day 2](./day2/) | Colorful Waypoints | ✅ | ✅ | ✅ | Modular arithmetic + greedy frequency grouping |
-| Day 3 | *TBD* | ⬜ | ⬜ | ⬜ | |
+| [Day 3](./day3/) | Foggy Forest | ✅ | ✅ | ✅ | Row bitmasks + 90° vector rotation |
 | Day 4 | *TBD* | ⬜ | ⬜ | ⬜ | |
 | Day 5 | *TBD* | ⬜ | ⬜ | ⬜ | |
 
