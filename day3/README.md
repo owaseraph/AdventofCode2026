@@ -45,28 +45,3 @@ Let $R$ be the number of rows, $C$ the number of columns, and $N$ the number of 
 * **Part 2:**
   * **Time Complexity:** $O(N^2)$ to test all ordered pairs of trees with $O(1)$ corner lookups.
   * **Space Complexity:** $O(N)$ to store the tree coordinate list (plus $O(N)$ for the lookup set in Python, or $O(1)$ auxiliary space using direct grid indexing in C++ and Java).
-
-## Language Implementations
-
-| Component | Python (`python/main.py`) | C++ (`cpp/main.cpp`) | Java (`java/Main.java`) |
-| :--- | :--- | :--- | :--- |
-| **Row Bitmask** | Arbitrary-precision `int` | `std::bitset<512>` | `java.util.BitSet` |
-| **Right Shift by `d`** | `both >> d` | `both >> d` | `both.get(d, cols)` |
-| **Popcount** | `.bit_count()` | `.count()` | `.cardinality()` |
-| **Part 2 Corner Lookup** | `tuple in set` (`O(1)`) | Bounds-checked `grid[r][c]` | Bounds-checked `grid.get(r).charAt(c)` |
-| **Accumulator** | `int` | `long long` | `long` |
-
-## How to Run
-
-From inside the `day3/` directory (with `input.txt` located in `day3/`):
-
-```bash
-# Python
-python python/main.py
-
-# C++
-g++ -std=c++17 -O2 cpp/main.cpp -o cpp/main && ./cpp/main
-
-# Java
-javac java/Main.java && java -cp java Main
-```
