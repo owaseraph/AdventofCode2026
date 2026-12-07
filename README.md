@@ -28,7 +28,8 @@ Advent2026/
 | [Day 1](./day1/) | Top-3 Frequent Numbers | ✅ | ✅ | ✅ | Hash map frequency count + sorting |
 | [Day 2](./day2/) | Colorful Waypoints | ✅ | ✅ | ✅ | Modular arithmetic + greedy frequency grouping |
 | [Day 3](./day3/) | Foggy Forest | ✅ | ✅ | ✅ | Row bitmasks + 90° vector rotation |
-| Day 4 | *TBD* | ⬜ | ⬜ | ⬜ | |
-| Day 5 | *TBD* | ⬜ | ⬜ | ⬜ | |
+| [Day 4](./day4/) | Perilous Pier | ✅ | ✅ | ✅ | Modulo bucket check + early-exit period search |
+| [Day 5](./day5/) | Rhythmic Factory | ✅ | ✅ | ✅ | Level-by-level BFS + 4-digit bounded state search |
+| [Day 6](./day6/) | Obscured Airfield | ✅ | ✅ | ✅ | Two-corner BFS grid reconstruction + 2D vector space |
 
 ---
